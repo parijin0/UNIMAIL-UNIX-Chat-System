@@ -40,9 +40,9 @@ All data is stored using **UNIX directories and text files**, eliminating the ne
 
 ---
 
-## ▶️ How to Run
+## ▶️ How to Run the Program
 
-1.  **Give execute permission:**
+1.  **Give execute permission to the script:**
     ```bash
     chmod +x unimail.sh
     ```
@@ -50,21 +50,38 @@ All data is stored using **UNIX directories and text files**, eliminating the ne
     ```bash
     ./unimail.sh
     ```
-3.  **Usage:** Follow the on-screen menu to register, log in, and start messaging.
+3.  **Usage:**
+    Use the on-screen menu to register users, log in, and start messaging.
 
 ---
 
 ## 📂 File Structure
 
-```yaml
-UNIMAIL/
-│
-├── unimail.sh           # Main Bash script
-├── users.txt            # Database of registered usernames
-└── data/                # Root directory for user data
-    ├── user1/           
-    │   ├── inbox.txt    # Received messages
-    │   └── sent.txt     # Sent messages
-    └── user2/           
-        ├── inbox.txt
-        └── sent.txt
+The system uses a hierarchical directory-based storage system. Each user has a unique directory created upon registration.
+
+* **`users.txt`** – Stores all registered usernames.
+* **`data/[username]/inbox.txt`** – Stores all messages received by the user.
+* **`data/[username]/sent.txt`** – Stores a history of messages sent by the user.
+
+---
+
+## 🎯 Applications
+
+* **Educational UNIX Labs:** Practical implementation of lab concepts.
+* **Learning Bash Scripting:** Understanding automation and command-line logic.
+* **File-Based Data Storage:** Demonstrates how to manage data without a SQL database.
+* **UNIX Automation:** Showcases the power of shell scripts in managing system tasks.
+* **Local Communication:** Small-scale messaging for users on the same UNIX system.
+
+---
+
+## 👩‍💻 Authors
+
+| Name | Enrollment Number |
+| :--- | :--- |
+| **Pari Jindal** | 2401030147 |
+| **Kopal Kashyap** | 2401030160 |
+| **Malya Khajuria** | 2401030158 |
+
+### 🏫 Course Details
+**UNIX Programming Lab (PBL)** Jaypee Institute of Information Technology, Noida.
